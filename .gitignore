@@ -7,3 +7,4 @@ src-tauri/resources/nasm/*
 !src-tauri/resources/nasm/README.txt
 *.lst
 .DS_Store
+build
